@@ -9,7 +9,7 @@ Uses **web search** to find companies, then an **LLM via Amazon Bedrock** (OpenA
 3. Apply **prompt-level guardrails** against fabricated contact details  
 4. Fall back to a **keyword heuristic** when the model is unavailable  
 
-Excel / CSV export for outbound workflows. This is **not** the Upwork job scanner.
+Excel / CSV export for outbound workflows.
 
 ## Features
 
